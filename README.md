@@ -29,7 +29,8 @@ The main objective was to deploy the frontend and backend separately, configure 
 ### Architecture Diagram
 
 Architecture diagram will be added here:
-
+## AWS Architecture
+![AWS Two-Tier Architecture](architecture/aws-2-tier-architecture.png)
 `architecture/aws-2-tier-architecture.png`
 
 ## AWS Infrastructure
